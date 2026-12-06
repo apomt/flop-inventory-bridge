@@ -27,6 +27,6 @@ Windowsではpy -3.12、Linuxではpython3を使えます。高さ879317のextri
 
 既存のSession Preflightの仮定デモを使います。既存のpreflight出力JSONを --input に渡すこともできます。正式オファーを最新の公開インターフェースで確認する場合は、既存ガイドのリクエスト・固定CLIから実行します。
 
-    python -m reliability_lab.capital_diagnostic offer-live --request REQUEST.json --node NODE --node-project flop-node-deps --official-cli OFFICIAL_CLI --spend-planck 500000000000000000
+    python -m reliability_lab.capital_diagnostic offer-live --request REQUEST.json --node NODE --node-project flop-node-deps/package.json --official-cli OFFICIAL_CLI --spend-planck 500000000000000000
 
 成功経路とtimeout経路を別々に出し、両方揃う場合だけ参考必要額を算出します。両当事者の不足額を別に表示します。片側の費用やRuntimeを確認できなければ、その範囲は見積不能です。並行予約の計算は費用を再利用できない場合の参考値です。実際に引き落とされた額、戻入額、最終徴収額は将来の見積りに含まれません。強制的な全費用上限は未確認で、自動購入は無効です。Phase 13の統計予測は名目90%の検証目標を満たさなかったため、このツールによる支払許可には使いません。 [既存の接続手順](connector-ja.md)

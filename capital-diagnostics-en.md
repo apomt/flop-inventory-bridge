@@ -29,7 +29,7 @@ To reuse the resulting JSON, save the output as a local file (UTF-8 recommended)
 
 This uses the existing offline Session Preflight assumptions. Use --input with JSON from the existing preflight command to inspect a saved reference. For a fresh, signed-offer reference without any wallet key, run:
 
-    python -m reliability_lab.capital_diagnostic offer-live --request REQUEST.json --node NODE --node-project flop-node-deps --official-cli OFFICIAL_CLI --spend-planck 500000000000000000
+    python -m reliability_lab.capital_diagnostic offer-live --request REQUEST.json --node NODE --node-project flop-node-deps/package.json --official-cli OFFICIAL_CLI --spend-planck 500000000000000000
 
 Use the existing connector guide for the request structure and the pinned CLI path. The live command checks the signed offer, expiry, Runtime and chain scope through Session Preflight, then attaches current official fee references where available. Miner fees, admission checks, most pending account effects and actual payment are independent fields. If either branch lacks fee input, the corresponding full reference and shortfall are unknown. Parallel scenarios multiply separate no-reuse reserves for each party. They do not estimate scheduling capacity. Supported Runtime behavior depends on the existing pinned preflight. A different Runtime can leave the live reference unavailable. The historical mode can still read an evidence package for that Runtime.
 
