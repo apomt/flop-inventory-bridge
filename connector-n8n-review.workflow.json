@@ -1,0 +1,74 @@
+{
+  "name": "FLOP EC local receipt review",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "nodes": [
+    {
+      "id": "44526566-e28f-4392-b89e-7ecbf587549c",
+      "name": "Review one local report",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "d0af04b9-a466-4990-9561-faa0c4e69c4a",
+      "name": "Read a single connector result",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "operation": "read",
+        "fileSelector": "./approved-input/receipt.json",
+        "options": {}
+      }
+    },
+    {
+      "id": "8dbe9334-ee78-4550-ba73-1a05429a909c",
+      "name": "Parse result for human review",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1,
+      "position": [
+        480,
+        0
+      ],
+      "parameters": {
+        "operation": "fromJson",
+        "destinationKey": "report",
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Review one local report": {
+      "main": [
+        [
+          {
+            "node": "Read a single connector result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read a single connector result": {
+      "main": [
+        [
+          {
+            "node": "Parse result for human review",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+id	brand	model	category	material	size_mm	condition	defect	conflict	ja	en
+camera-a	Canon	IXY 650	camera	-	-	used	scratch	none	Canon IXY 650の中古デジカメ。底の三脚穴の脇に線傷。素材と寸法は未計測。	Used Canon IXY 650 digital camera. A scratch sits beside the tripod socket. Material and dimensions are unrecorded.
+camera-b	Nikon	COOLPIX A100	camera	-	-	unverified	none	condition	Nikon COOLPIX A100。見出しは新品、本文では通電済みの中古と説明。外装の傷は記載なし。	Nikon COOLPIX A100. The heading says new, but the body says it was powered on and used. No exterior flaw is specified.
+camera-c	OLYMPUS	TG-6	camera	-	-	used	dent	none	OLYMPUS TG-6の中古品。角に小さなへこみ。防水試験は行っていない。	Used OLYMPUS TG-6. One corner is dented. Water resistance was not tested.
+camera-d	RICOH	GR III	camera	-	-	unverified	none	none	RICOH GR III。写真だけ届いており、動作や使用歴は確認できていない。	RICOH GR III. Only photos have arrived. Operation and prior use have not been verified.
+camera-e	Panasonic	DMC-TZ85	camera	-	-	used	stain	none	Panasonic DMC-TZ85の中古カメラ。背面ゴムの表面に薄い汚れ。重さは不明。	Used Panasonic DMC-TZ85 camera. There is a faint stain on the rear rubber. Weight is unknown.
+camera-f	FUJIFILM	X-A5	camera	-	-	used	missing	none	FUJIFILM X-A5の中古ボディ。バッテリー蓋が欠品している。レンズは付かない。	Used FUJIFILM X-A5 camera body. The battery door is missing. A lens is not included.
+bag-a	PORTER	622-76963	bag	nylon	280	used	stain	none	PORTER 622-76963の中古バッグ。主素材ナイロン、横幅28 cm。底に汚れ。	Used PORTER 622-76963 bag. Main fabric is nylon, width 28 cm. There is a stain on the base.
+bag-b	GREGORY	-	bag	nylon	305	used	tear	none	GREGORYの中古デイパック。ナイロン、横30.5 cm。内ポケットが破れている。型番記載なし。	Used GREGORY daypack. Nylon, 30.5 cm wide. The inner pocket is torn. No model number is given.
+bag-c	-	K-D41	bag	leather	235	unverified	scratch	none	ロゴが読めない鞄。管理表示では製品型番K-D41、革、幅235 mm。傷あり、使用歴不明。	A bag with an unreadable logo. The product label gives model K-D41, leather and a width of 235 mm. Scratched, with use history unknown.
+bag-d	anello	AT-B0193	bag	polyester	270	used	none	size	anello AT-B0193の中古バッグ、ポリエステル。説明の横幅は27 cm、採寸欄は300 mm。	anello AT-B0193 used polyester bag. Description width 27 cm, measurement table width 300 mm.
+bag-e	LeSportsac	-	bag	nylon	320	new	none	none	LeSportsacの未使用ショルダー。素材表示ナイロン、幅32 cm。型番は記されていない。	Unused LeSportsac shoulder bag. Label says nylon, width 32 cm. No model is stated.
+bag-f	TUMI	22020	bag	nylon	360	used	dent	none	TUMI 22020の中古バッグ。ナイロン、幅0.36 m。金具一か所にへこみ。	Used TUMI 22020 bag. Nylon, width 0.36 m. A metal fitting is dented.
+shoes-a	ASICS	GEL-1130	shoes	-	265	used	stain	none	ASICS GEL-1130の中古靴。JP26.5 cm。右足のつま先に汚れ。素材不明。	Used ASICS GEL-1130 shoes, JP 26.5 cm. Stain on the right toe. Material unknown.
+shoes-b	New Balance	M5740	shoes	-	270	used	tear	none	New Balance M5740の中古スニーカー、27.0 cm。内側布に破れ。素材タグはない。	Used New Balance M5740 sneakers, 27.0 cm. The inner lining is torn. No material label.
+shoes-c	CONVERSE	-	shoes	canvas	245	used	stain	none	CONVERSEの中古靴。キャンバス、24.5 cm、かかとに黒い汚れ。型番不明。	Used CONVERSE shoes. Canvas, 24.5 cm. Black stain at the heel. Model unknown.
+shoes-d	Clarks	26155515	shoes	leather	260	used	scratch	none	Clarks 26155515の中古靴。アッパーは革、メーカー記載26 cm。左足の甲に傷。	Used Clarks 26155515 shoes. Leather uppers, marked 26 cm by the manufacturer. Scratch across the left upper.
+shoes-e	MIZUNO	-	shoes	-	-	new	none	none	MIZUNOの新品スニーカー。US 8の表記のみ。換算表なし。型番と素材は不明。	New MIZUNO sneakers. Marked US 8 only, with no conversion chart. Model and material are unknown.
+shoes-f	VANS	VN0A38G1	shoes	canvas	250	used	missing	none	VANS VN0A38G1、キャンバス製の中古靴。25 cm。左の靴ひもが欠品。	Used VANS VN0A38G1 canvas shoes, 25 cm. Left shoelace missing.
+audio-a	SONY	WH-1000XM4	audio	-	-	used	tear	none	SONY WH-1000XM4の中古ヘッドホン。右イヤーパッドの表皮が破れている。	Used SONY WH-1000XM4 headphones. The right earpad covering is torn.
+audio-b	BOSE	QC35 II	audio	-	-	used	scratch	none	BOSE QC35 IIの中古ヘッドホン。バンド外側に傷、音質評価は未実施。	Used BOSE QC35 II headphones. Scratch on the outer band. Sound quality was not assessed.
+audio-c	JBL	FLIP 6	audio	-	-	used	dent	none	JBL FLIP 6の中古スピーカー。筒端にへこみあり。寸法の記録なし。	Used JBL FLIP 6 speaker. One end is dented. Dimensions were not recorded.
+audio-d	audio-technica	ATH-M50x	audio	-	-	unverified	none	identity	audio-technicaのヘッドホン。見出しはATH-M50x、同じ品のラベル欄はATH-M40x。使用歴不明。	audio-technica headphones. The heading says ATH-M50x and the same item's label field says ATH-M40x. Prior use is unknown.
+audio-e	Sennheiser	HD 599	audio	-	-	new	missing	none	Sennheiser HD 599の未使用ヘッドホン。標準の交換ケーブルが欠品。	Unused Sennheiser HD 599 headphones. The standard spare cable is missing.
+audio-f	-	BT-24	audio	-	-	used	stain	none	メーカー記載のない中古スピーカー。型番BT-24、布の面に汚れ。材質の表示は未確認。	Used speaker with no maker listed. Model BT-24, stain on the cloth face. Material label unverified.
+tools-a	makita	TD172D	tool	-	-	used	scratch	none	makita TD172Dの中古インパクトドライバー。胴に傷、バッテリー電圧の測定なし。	Used makita TD172D impact driver. Scratches on the body. Battery voltage was not measured.
+tools-b	BOSCH	GSR 10.8V-15	tool	-	-	used	missing	none	BOSCH GSR 10.8V-15の中古ドリル。取扱説明書が欠品。	Used BOSCH GSR 10.8V-15 drill. The instruction booklet is missing.
+tools-c	KTC	BR3L	tool	steel	275	used	stain	none	KTC BR3L。鋼製の中古ラチェット、全長27.5 cm。柄の先に汚れ。	KTC BR3L used steel ratchet. Total length 27.5 cm. Stain at the end of the handle.
+tools-d	-	-	tool	steel	180	used	dent	none	刻印不明の中古ペンチ。鋼、全長18 cm。支点の金具にへこみ。型番は読めません。	Used pliers with unreadable markings. Steel, total length 18 cm. Dent near the pivot. The model is unreadable.
+tools-e	VESSEL	220USB	tool	-	-	unverified	none	condition	VESSEL 220USB。新品欄にチェック、同じ本体の説明には使用済みと記載。	VESSEL 220USB. The new box is checked, but the description says the same unit was used.
+tools-f	HiKOKI	WH36DC	tool	-	-	used	stain	none	HiKOKI WH36DCの中古電動工具。グリップに白い汚れ。サイズ記載なし。	Used HiKOKI WH36DC power tool. White stain on the grip. No size is specified.
+wear-a	UNIQLO	-	apparel	cotton	510	used	stain	none	UNIQLOの中古シャツ。綿100%。身幅51 cm。襟に汚れ。商品番号が読めない。	Used UNIQLO shirt. Pure cotton. Chest width 51 cm. Collar stain. Product number is unreadable.
+wear-b	Patagonia	23056	apparel	polyester	540	used	tear	none	Patagonia 23056の中古ジャケット。ポリエステル、身幅54 cm。裏地に破れ。	Used Patagonia 23056 jacket. Polyester, chest width 54 cm. The lining is torn.
+wear-c	Levi's	501	apparel	cotton	400	used	none	none	Levi's 501の中古ジーンズ。綿、平置きウエスト40 cm。傷や汚れの記載なし。	Used Levi's 501 jeans. Cotton, 40 cm straight across the waist. No flaw is stated.
+wear-d	MUJI	-	apparel	linen	-	new	none	none	MUJIの未使用リネンシャツ。サイズ表記M。数値の採寸や型番は記載なし。	Unused MUJI linen shirt. Marked size M. No measurements or model number are given.
+wear-e	-	F-042	apparel	-	440	used	tear	none	ブランド表記なしの中古スカート、型番F-042。ウエスト幅44 cm。裾に破れ。素材不明。	Unbranded used skirt, model F-042. Waist width 44 cm. Torn hem. Material unknown.
+wear-f	adidas	HK7324	apparel	polyester	500	used	none	size	adidas HK7324の中古トップ。ポリエステル、説明欄は身幅50 cm、採寸表では530 mm。	Used adidas HK7324 top, polyester. Description gives a chest width of 50 cm, while the table gives 530 mm.
+kitchen-a	HARIO	V60-02	cookware	ceramic	120	used	scratch	none	HARIO V60-02の中古ドリッパー。陶器、外径12 cm。底面に傷。	Used HARIO V60-02 ceramic dripper. Outer diameter 12 cm. Scratch on the bottom.
+kitchen-b	THERMOS	-	cookware	steel	180	used	dent	none	THERMOSの中古真空容器。ステンレス鋼、本体高さ18 cm。側面にへこみ。型番なし。	Used THERMOS vacuum container. Stainless steel, body height 18 cm. Side dent. No model listed.
+kitchen-c	T-fal	G25405	cookware	aluminum	260	used	scratch	none	T-fal G25405の中古フライパン。アルミニウム、口径26 cm。内側に傷。	Used T-fal G25405 aluminum pan. Opening diameter 26 cm. Scratched inner surface.
+kitchen-d	Le Creuset	-	cookware	cast_iron	200	used	chip	none	Le Creusetの中古鍋。鋳鉄、口径20 cm。ふちに小さな欠け。番号は見当たらない。	Used Le Creuset cast-iron pot. Opening diameter 20 cm. Small chip on the rim. No number found.
+kitchen-e	ZOJIRUSHI	SM-ZA48	cookware	steel	-	used	missing	none	ZOJIRUSHI SM-ZA48の中古ボトル。ステンレス製。パッキンが欠品し、高さは不明。	Used ZOJIRUSHI SM-ZA48 steel bottle. The gasket is missing and height is unknown.
+kitchen-f	-	-	cookware	glass	150	unverified	chip	none	銘のないガラス製の器。直径0.15 m、ふちに欠け、未使用かどうか不明。	Glass bowl with no maker's mark. Diameter 0.15 m. Chipped rim. Use history unknown.
+pc-a	Logitech	MX Master 3S	computer	-	-	used	stain	none	Logitech MX Master 3Sの中古マウス。側面に汚れ。素材や寸法は未記載。	Used Logitech MX Master 3S mouse. Stain on the side. No dimensions or materials stated.
+pc-b	PFU	HHKB Type-S	computer	-	-	used	missing	none	PFU HHKB Type-Sの中古キーボード。右Shiftのキーキャップが欠品。	Used PFU HHKB Type-S keyboard. Right Shift keycap is missing.
+pc-c	Apple	A2681	computer	aluminum	304	used	dent	none	Apple A2681の中古ノートPC。アルミニウム外装、横幅304 mm。角にへこみ。	Used Apple A2681 laptop. Aluminum housing, width 304 mm. Dent at a corner.
+pc-d	DELL	U2720Q	computer	-	-	unverified	none	identity	DELLのモニター。同じ製品の見出しはU2720Q、背面ラベルの欄はU2723QE。使用歴は不明。	DELL monitor. The title gives U2720Q while the rear label field for the same unit gives U2723QE. Prior use is unknown.
+pc-e	BUFFALO	WSR-3200AX4S	computer	-	-	new	none	none	BUFFALO WSR-3200AX4Sの未使用ルーター。外観を撮影したのみ。寸法と材質の記載なし。	Unused BUFFALO WSR-3200AX4S router, photographed only. Dimensions and materials are not recorded.
+pc-f	-	K240	computer	plastic	290	used	scratch	none	メーカー不明の中古キーボード。型番K240、樹脂製、全幅29 cm。裏に傷。	Used keyboard of unknown make. Model K240, plastic, overall width 29 cm. Scratch on the underside.
+watch-a	CASIO	DW-5600E	watch	resin	43	used	scratch	none	CASIO DW-5600Eの中古腕時計。樹脂ケース、幅43 mm。ガラス面に傷。	Used CASIO DW-5600E watch. Resin case, width 43 mm. Scratch on the crystal.
+watch-b	SEIKO	SARB033	watch	steel	38	used	dent	none	SEIKO SARB033の中古時計。鋼ケース、直径3.8 cm。ラグの端にへこみ。	Used SEIKO SARB033 watch. Steel case, diameter 3.8 cm. A lug end is dented.
+watch-c	CITIZEN	BM8180	watch	steel	37	used	missing	none	CITIZEN BM8180の中古腕時計。ステンレス鋼ケース、37 mm。ベルトが欠品。	Used CITIZEN BM8180 watch. Stainless steel case, 37 mm. Strap missing.
+watch-d	TIMEX	-	watch	-	-	new	none	none	TIMEXの未使用腕時計。型番、ケース材質、幅の表示は見当たらない。	Unused TIMEX watch. No visible model number, case material or width.
+watch-e	-	R-702	watch	-	-	unverified	scratch	none	銘のない時計。型番R-702、風防に傷。使用歴や材質、寸法は不明。	Unmarked watch, model R-702. Scratch on the crystal. Use history, material and size unknown.
+watch-f	ORIENT	RA-AA0001	watch	steel	42	used	none	size	ORIENT RA-AA0001の中古時計。鋼ケース。説明の径42 mm、採寸欄は4.5 cm。	Used ORIENT RA-AA0001 watch. Steel case. Description diameter 42 mm; measurement section 4.5 cm.

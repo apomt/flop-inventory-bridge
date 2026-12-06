@@ -1,0 +1,116 @@
+{
+  "id": "FlopInventoryV1X1",
+  "name": "FLOP inventory batch review",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "saveManualExecutions": false
+  },
+  "nodes": [
+    {
+      "id": "flop-inventory-0",
+      "name": "Start batch review",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "flop-inventory-1",
+      "name": "Read approved batch",
+      "type": "n8n-nodes-base.readWriteFile",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "operation": "read",
+        "fileSelector": "./approved-input/batch.json",
+        "options": {}
+      }
+    },
+    {
+      "id": "flop-inventory-2",
+      "name": "Decode batch JSON",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1,
+      "position": [
+        480,
+        0
+      ],
+      "parameters": {
+        "operation": "fromJson",
+        "destinationKey": "packet",
+        "options": {}
+      }
+    },
+    {
+      "id": "flop-inventory-3",
+      "name": "Process local batch",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        720,
+        0
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8765/v1/jobs",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "X-FLOP-Workflow",
+              "value": "inventory-v1"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.packet) }}",
+        "options": {
+          "timeout": 20000
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Start batch review": {
+      "main": [
+        [
+          {
+            "node": "Read approved batch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read approved batch": {
+      "main": [
+        [
+          {
+            "node": "Decode batch JSON",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Decode batch JSON": {
+      "main": [
+        [
+          {
+            "node": "Process local batch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

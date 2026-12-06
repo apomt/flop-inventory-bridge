@@ -1,0 +1,14 @@
+[
+  {"id":"doc-faucet","family":"rpc","lang":"ja","text":"あるサービスの仕様に「受付済みはキューへ追加した状態。確定済みは署名済み台帳に記録された状態」とある。応答は受付済み。台帳照会はタイムアウトした。支出を確定とみなせるか。","gold":"pending"},
+  {"id":"doc-proofs","family":"rpc","lang":"en","text":"A protocol accepts only receipts bound to the requested network and payer. A receipt is finalized but names a different payer. Is it evidence of success for this request? Answer accepted, pending, or rejected.","gold":"rejected"},
+  {"id":"doc-registry","family":"rpc","lang":"ja","text":"公開一覧では各項目が24時間キャッシュされる。昨日存在したモデルは今日の一覧にあるが、個別の起動確認に失敗した。現在使えると確定できるか。accepted、pending、rejectedで答える。","gold":"pending"},
+  {"id":"doc-rounding","family":"units","lang":"ja","text":"ポイントは小数第18位まで保持する。文字列1.000000000000000001を最小単位の整数に変換せよ。","gold":"1000000000000000001"},
+  {"id":"doc-dimensions","family":"units","lang":"en","text":"Normalize a stated width of 7.25 centimeters to exact millimeters. Return a decimal string, without rounding.","gold":"72.5"},
+  {"id":"doc-bounds","family":"units","lang":"ja","text":"許容額は上限以下。上限100、見積91、回収用予備10を全て整数単位で扱う。承認できるならaccepted、できないならrejected。","gold":"rejected"},
+  {"id":"code-order","family":"control-code","lang":"ja","text":"関数 f(x) は if x > 5: return 'A' を実行し、残りなら if x == 5: return 'B' を実行し、残りに 'C' を返す。f(5) の返値を1文字で答えよ。","gold":"B"},
+  {"id":"code-loop","family":"control-code","lang":"en","text":"Python snippet: n=0; in a loop over [2,4,5], add x to n only if x%2==0. What decimal integer is n after the loop?","gold":"6"},
+  {"id":"code-copy","family":"control-code","lang":"ja","text":"Python: a=[1,2]; b=a[:]; b.append(3)。a の長さを十進整数で答えよ。","gold":"2"},
+  {"id":"code-key","family":"mapping-code","lang":"en","text":"In Python, d={'n':0}. Evaluate d.get('n', 8). Answer with the decimal value.","gold":"0"},
+  {"id":"code-last","family":"mapping-code","lang":"ja","text":"Python: d={}; d['p']=1; d['p']=9。len(d) を十進数で答えよ。","gold":"1"},
+  {"id":"code-set","family":"mapping-code","lang":"en","text":"Python: items=[{'id':'x'},{'id':'x'},{'id':'y'}]. Evaluate len({x['id'] for x in items}).","gold":"2"}
+]

@@ -1,0 +1,9 @@
+{
+  "schema": "flop-inventory-batch/v1",
+  "job_id": "inventory-example-001",
+  "mode": "inventory",
+  "items": [
+    {"id": "sample-camera", "description": "Nikon A100 中古カメラ。ボディ表面に傷があります。", "local_processing_approved": true},
+    {"id": "sample-tool", "description": "VESSEL 220USB 未使用の工具です。外箱に汚れがあります。", "local_processing_approved": true}
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "provider": "deterministic_rules",
+  "independent_fixture_sha256": "a96642c2f3602571c0a3a285adde50020ab527548a08401dc21fb158a54339e5",
+  "independent_cases": 34,
+  "independent_fields_correct": {
+    "phase9": {
+      "brand": 14,
+      "model": 21,
+      "condition": 27
+    },
+    "phase10": {
+      "brand": 34,
+      "model": 33,
+      "condition": 34
+    }
+  },
+  "independent_phase10_mismatches": [
+    [
+      "ja-12",
+      "model"
+    ]
+  ],
+  "legacy": {
+    "phase9": {
+      "legacy": {
+        "all": {
+          "cases": 657,
+          "structured": 645,
+          "exact": 538,
+          "fields": 1248,
+          "correct_fields": 1114,
+          "missing": 12
+        },
+        "difficulty:basic": {
+          "cases": 143,
+          "structured": 143,
+          "exact": 118,
+          "fields": 273,
+          "correct_fields": 244,
+          "missing": 0
+        },
+        "difficulty:hard": {
+          "cases": 184,
+          "structured": 172,
+          "exact": 150,
+          "fields": 345,
+          "correct_fields": 307,
+          "missing": 12
+        },
+        "difficulty:medium": {
+          "cases": 330,
+          "structured": 330,
+          "exact": 270,
+          "fields": 630,
+          "correct_fields": 563,
+          "missing": 0
+        },
+        "language:en": {
+          "cases": 326,
+          "structured": 321,
+          "exact": 269,
+          "fields": 620,
+          "correct_fields": 555,
+          "missing": 5
+        },
+        "language:ja": {
+          "cases": 331,
+          "structured": 324,
+          "exact": 269,
+          "fields": 628,
+          "correct_fields": 559,
+          "missing": 7
+        },
+        "split:dev": {
+          "cases": 218,
+          "structured": 215,
+          "exact": 184,
+          "fields": 415,
+          "correct_fields": 376,
+          "missing": 3
+        },
+        "split:test": {
+          "cases": 221,
+          "structured": 215,
+          "exact": 183,
+          "fields": 418,
+          "correct_fields": 377,
+          "missing": 6
+        },
+        "split:train": {
+          "cases": 218,
+          "structured": 215,
+          "exact": 171,
+          "fields": 415,
+          "correct_fields": 361,
+          "missing": 3
+        },
+        "task:brand": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 28,
+          "fields": 54,
+          "correct_fields": 28,
+          "missing": 0
+        },
+        "task:category": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 54,
+          "fields": 54,
+          "correct_fields": 54,
+          "missing": 0
+        },
+        "task:compare": {
+          "cases": 51,
+          "structured": 51,
+          "exact": 50,
+          "fields": 102,
+          "correct_fields": 101,
+          "missing": 0
+        },
+        "task:condition": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 52,
+          "fields": 54,
+          "correct_fields": 52,
+          "missing": 0
+        },
+        "task:conflict": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 53,
+          "fields": 54,
+          "correct_fields": 53,
+          "missing": 0
+        },
+        "task:defect": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 53,
+          "fields": 54,
+          "correct_fields": 53,
+          "missing": 0
+        },
+        "task:grounded_draft": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 50,
+          "fields": 162,
+          "correct_fields": 156,
+          "missing": 0
+        },
+        "task:material": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 54,
+          "fields": 54,
+          "correct_fields": 54,
+          "missing": 0
+        },
+        "task:model": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 31,
+          "fields": 54,
+          "correct_fields": 31,
+          "missing": 0
+        },
+        "task:size_mm": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 54,
+          "fields": 54,
+          "correct_fields": 54,
+          "missing": 0
+        },
+        "task:structured": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 7,
+          "fields": 378,
+          "correct_fields": 318,
+          "missing": 0
+        },
+        "task:technical": {
+          "cases": 12,
+          "structured": 0,
+          "exact": 0,
+          "fields": 12,
+          "correct_fields": 0,
+          "missing": 12
+        },
+        "task:translation_facts": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 52,
+          "fields": 162,
+          "correct_fields": 160,
+          "missing": 0
+        }
+      },
+      "heldout_fields": {
+        "brand_n": 36,
+        "brand_correct": 21,
+        "model_n": 36,
+        "model_correct": 20,
+        "condition_n": 72,
+        "condition_correct": 69
+      }
+    },
+    "phase10": {
+      "legacy": {
+        "all": {
+          "cases": 657,
+          "structured": 645,
+          "exact": 568,
+          "fields": 1248,
+          "correct_fields": 1146,
+          "missing": 12
+        },
+        "difficulty:basic": {
+          "cases": 143,
+          "structured": 143,
+          "exact": 138,
+          "fields": 273,
+          "correct_fields": 268,
+          "missing": 0
+        },
+        "difficulty:hard": {
+          "cases": 184,
+          "structured": 172,
+          "exact": 148,
+          "fields": 345,
+          "correct_fields": 303,
+          "missing": 12
+        },
+        "difficulty:medium": {
+          "cases": 330,
+          "structured": 330,
+          "exact": 282,
+          "fields": 630,
+          "correct_fields": 575,
+          "missing": 0
+        },
+        "language:en": {
+          "cases": 326,
+          "structured": 321,
+          "exact": 283,
+          "fields": 620,
+          "correct_fields": 573,
+          "missing": 5
+        },
+        "language:ja": {
+          "cases": 331,
+          "structured": 324,
+          "exact": 285,
+          "fields": 628,
+          "correct_fields": 573,
+          "missing": 7
+        },
+        "split:dev": {
+          "cases": 218,
+          "structured": 215,
+          "exact": 187,
+          "fields": 415,
+          "correct_fields": 381,
+          "missing": 3
+        },
+        "split:test": {
+          "cases": 221,
+          "structured": 215,
+          "exact": 197,
+          "fields": 418,
+          "correct_fields": 392,
+          "missing": 6
+        },
+        "split:train": {
+          "cases": 218,
+          "structured": 215,
+          "exact": 184,
+          "fields": 415,
+          "correct_fields": 373,
+          "missing": 3
+        },
+        "task:brand": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 33,
+          "fields": 54,
+          "correct_fields": 33,
+          "missing": 0
+        },
+        "task:category": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 54,
+          "fields": 54,
+          "correct_fields": 54,
+          "missing": 0
+        },
+        "task:compare": {
+          "cases": 51,
+          "structured": 51,
+          "exact": 50,
+          "fields": 102,
+          "correct_fields": 101,
+          "missing": 0
+        },
+        "task:condition": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 53,
+          "fields": 54,
+          "correct_fields": 53,
+          "missing": 0
+        },
+        "task:conflict": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 53,
+          "fields": 54,
+          "correct_fields": 53,
+          "missing": 0
+        },
+        "task:defect": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 53,
+          "fields": 54,
+          "correct_fields": 53,
+          "missing": 0
+        },
+        "task:grounded_draft": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 51,
+          "fields": 162,
+          "correct_fields": 158,
+          "missing": 0
+        },
+        "task:material": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 54,
+          "fields": 54,
+          "correct_fields": 54,
+          "missing": 0
+        },
+        "task:model": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 38,
+          "fields": 54,
+          "correct_fields": 38,
+          "missing": 0
+        },
+        "task:size_mm": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 54,
+          "fields": 54,
+          "correct_fields": 54,
+          "missing": 0
+        },
+        "task:structured": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 24,
+          "fields": 378,
+          "correct_fields": 336,
+          "missing": 0
+        },
+        "task:technical": {
+          "cases": 12,
+          "structured": 0,
+          "exact": 0,
+          "fields": 12,
+          "correct_fields": 0,
+          "missing": 12
+        },
+        "task:translation_facts": {
+          "cases": 54,
+          "structured": 54,
+          "exact": 51,
+          "fields": 162,
+          "correct_fields": 159,
+          "missing": 0
+        }
+      },
+      "heldout_fields": {
+        "brand_n": 36,
+        "brand_correct": 29,
+        "model_n": 36,
+        "model_correct": 24,
+        "condition_n": 72,
+        "condition_correct": 71
+      }
+    }
+  },
+  "paid_inference_calls": 0,
+  "actual_model_evaluation": false
+}
