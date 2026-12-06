@@ -15,6 +15,7 @@ NEW = re.compile(r"新品(?!同様|では|でない)|未使用|\b(?:unused|new)\
 USED = re.compile(r"中古|使用済み|(?:前所有者|本品)が?使用|(?<!un)\bused\b", re.I)
 COMPARISON = re.compile(r"対応|互換|管理番号|同じ(?:品|製品)|\b(?:compatible|fits|SKU|same (?:item|unit)|for parts)\b", re.I)
 SEPARATOR = r"(?:^|[。；;|\n]|\.\s+|\s[/／]\s)"
+NEGATIVE = re.compile(r"(?:no\s+(?:signs?\s+of\s+)?|without\s+|[\sはがの]?\s*(?:なし|無し|ありません|見当たら|認められず|未確認))", re.I)
 
 
 def normalized(text):
@@ -43,6 +44,17 @@ def pick(rows, valid):
     if len(accepted) == 1 and len(accepted) == len({value for value, _ in rows}):
         return next(iter(accepted.items()))
     return None, None
+
+
+def defect_evidence(text):
+    for defect, terms in benchmark.DEFECT.items():
+        for match in re.finditer("|".join(terms), text, re.I):
+            before = text[max(0, match.start()-32):match.start()]
+            after = text[match.end():match.end()+15]
+            if re.search(r"(?:\bno\s+(?:signs?\s+of\s+)?|\bwithout\s+)$", before, re.I) or NEGATIVE.match(after):
+                continue
+            return defect, evidence(text, match)
+    return "none", None
 
 
 def extract(text):
@@ -84,7 +96,10 @@ def extract(text):
         facts["conflict"] = "identity"
     if facts["conflict"] != "none":
         reasons.append(facts["conflict"] + "_conflict")
-    facts.update(brand=brand, model=model, condition=condition)
+    defect, src = defect_evidence(text)
+    if src:
+        witnesses["defect"] = src
+    facts.update(brand=brand, model=model, condition=condition, defect=defect)
     return facts, witnesses, reasons
 
 

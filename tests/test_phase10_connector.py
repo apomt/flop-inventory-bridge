@@ -23,3 +23,11 @@ def test_preflight_distinguishes_liquidity_and_unverified_recovery():
     assert result["automatic_purchase"] is False and result["hard_all_in_cap_verified"] is False
     assert result["voucher_conditions"]["voucher_earned"] is False
     assert fee_estimate(fees["agent_open"], 2000000) is None
+
+
+def test_negative_defect_is_not_emitted_as_a_listed_defect():
+    for source in ("中古です。傷はありません。", "Used tray with no dents.", "使用済みです。汚れなし。"):
+        facts, witnesses, _ = extract(source)
+        assert facts["defect"] == "none" and "defect" not in witnesses
+    facts, witnesses, _ = extract("傷なし。側面に汚れあり。")
+    assert facts["defect"] == "stain" and witnesses["defect"]["text"] == "汚れ"
