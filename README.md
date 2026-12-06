@@ -1,5 +1,7 @@
 # FLOP Inventory Bridge
 
+[Capital diagnostics](capital-diagnostics-en.md)
+
 **Experimental community release.** Live paid inference through this connector is unverified. Automatic purchase is unavailable. Every draft requires human review.
 
 - The fixed 34-case synthetic evaluation improved brand from 14/34 to 34/34, model from 21/34 to 33/34 and condition from 27/34 to 34/34. One conflicting model written in a memo was extracted incorrectly. The original 657-case corpus is separate. Its held-out exact matches moved from 183/221 to 197/221. These are deterministic-rule results on authored data. Generalization to real listings and model translation quality are unverified.

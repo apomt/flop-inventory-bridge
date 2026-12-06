@@ -18,3 +18,6 @@ jobs:
       - run: python -m pytest -q
       - run: python -m reliability_lab.session_preflight demo
       - run: node --check reliability_lab/fixtures/phase8-connector-chain.cjs
+      - run: python -m reliability_lab.capital_diagnostic historical --sessions 2
+      - run: python -m reliability_lab.capital_diagnostic offer --sessions 2
+      - run: node --check reliability_lab/fixtures/reproduce-capital-879317.cjs

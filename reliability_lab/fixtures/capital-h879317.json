@@ -1,0 +1,128 @@
+{
+  "schema": "flop-capital-history-v1",
+  "genesis": "0x918abd58fb16306b30ef3886514cfaebffecb4de43e82b6f8ec4795c43cfd800",
+  "anchor": {
+    "height": 879317,
+    "block_hash": "0xebbf84e9f4c3030e2ccba6d64dadcc039a0c67e3f1a449c9b98611f1abe85729",
+    "metadata_sha256": "a796db3dac165c1096650c2f8f50021196eb46260febe00596123f15dc05ba33",
+    "source": "fixed official Testnet RPC"
+  },
+  "extrinsics": [
+    {
+      "height": 879317,
+      "index": 2,
+      "block_hash": "0xebbf84e9f4c3030e2ccba6d64dadcc039a0c67e3f1a449c9b98611f1abe85729",
+      "parent_hash": "0x7faf71313fb88a2d7446cdddc245e5338df1c88b2cd88e67f4653a9249b2bfd1",
+      "extrinsic_hash": "0xda1df74fbf9b53047aef770de3797a4c9b920bd0777447fa0857cd3ad3f9f279",
+      "runtime": 1014047,
+      "call": "computeChannel.registerSessionEvidence",
+      "parent_multiplier_raw": "264184787342875263461",
+      "runtime_metadata_inclusion_cap_planck": "12000000000000000",
+      "runtime_metadata_normal_base_weight": {
+        "refTime": 104489000,
+        "proofSize": 0
+      },
+      "parent_rpc_quote": {
+        "base_fee_planck": "522445000000000",
+        "length_fee_planck": "930000000",
+        "adjusted_weight_fee_planck": "344966643619286874340",
+        "rpc_tip_planck": null
+      },
+      "rpc_reported_total_planck": "344967166065216874340",
+      "declared_weight": {
+        "ref_time": 261155570000,
+        "proof_size": 69263622
+      },
+      "system_dispatch_event_weight": {
+        "refTime": 261260059000,
+        "proofSize": 69263622
+      },
+      "decoded_signed_tip_planck": "674000000000000000",
+      "fee_event": {
+        "actual_fee_planck": "686000000000000000",
+        "tip_planck": "674000000000000000"
+      },
+      "payer_balance_events": [
+        {
+          "method": "Withdraw",
+          "event_index": 6,
+          "amount_planck": "345641166065216874340"
+        },
+        {
+          "method": "Deposit",
+          "event_index": 9,
+          "amount_planck": "344955166065216874340"
+        }
+      ],
+      "observed_principal_deposit_planck": null,
+      "parent_account": {
+        "free_planck": "547997756680952515803",
+        "reserved_planck": "0",
+        "frozen_planck": "0"
+      },
+      "post_block_account": {
+        "free_planck": "547311756680952515803",
+        "reserved_planck": "0",
+        "frozen_planck": "0"
+      }
+    },
+    {
+      "height": 879317,
+      "index": 3,
+      "block_hash": "0xebbf84e9f4c3030e2ccba6d64dadcc039a0c67e3f1a449c9b98611f1abe85729",
+      "parent_hash": "0x7faf71313fb88a2d7446cdddc245e5338df1c88b2cd88e67f4653a9249b2bfd1",
+      "extrinsic_hash": "0x15ccc88b1a575381bdc00d840799127a5a10645b57ba2490f0c35f7ec9d87571",
+      "runtime": 1014047,
+      "call": "computeChannel.registerSessionEvidence",
+      "parent_multiplier_raw": "264184787342875263461",
+      "runtime_metadata_inclusion_cap_planck": "12000000000000000",
+      "runtime_metadata_normal_base_weight": {
+        "refTime": 104489000,
+        "proofSize": 0
+      },
+      "parent_rpc_quote": {
+        "base_fee_planck": "522445000000000",
+        "length_fee_planck": "950000000",
+        "adjusted_weight_fee_planck": "344966643619286874340",
+        "rpc_tip_planck": null
+      },
+      "rpc_reported_total_planck": "344967166065236874340",
+      "declared_weight": {
+        "ref_time": 261155570000,
+        "proof_size": 69263622
+      },
+      "system_dispatch_event_weight": {
+        "refTime": 261260059000,
+        "proofSize": 69263622
+      },
+      "decoded_signed_tip_planck": "674000000000000000",
+      "fee_event": {
+        "actual_fee_planck": "686000000000000000",
+        "tip_planck": "674000000000000000"
+      },
+      "payer_balance_events": [
+        {
+          "method": "Withdraw",
+          "event_index": 13,
+          "amount_planck": "345641166065236874340"
+        },
+        {
+          "method": "Deposit",
+          "event_index": 16,
+          "amount_planck": "344955166065236874340"
+        }
+      ],
+      "observed_principal_deposit_planck": null,
+      "parent_account": {
+        "free_planck": "539302571265593035946",
+        "reserved_planck": "0",
+        "frozen_planck": "0"
+      },
+      "post_block_account": {
+        "free_planck": "538616571265593035946",
+        "reserved_planck": "0",
+        "frozen_planck": "0"
+      }
+    }
+  ]
+}
